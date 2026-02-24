@@ -1,0 +1,2 @@
+# giri2908-Employee-Leave-Management-Fiori-Application
+Designed and developed a Fiori-style SAP UI5 web application for managing employee leave requests.Implemented MVC architecture, XML views, and data binding for efficient UI interaction. Enabled employees to apply and track leaves, and managers to approve or reject requests.Integrated mock JSON models with routing and navigation b/w multiple pages.
