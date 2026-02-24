@@ -1,0 +1,41 @@
+<mvc:View
+    controllerName="project4.emp.project4.controller.admin"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Leave Approval Panel">
+        <content>
+            <Table id="leaveTable" inset="false" items="{/leaveRequests}">
+                <columns>
+                    <Column><Text text="Employee Name"/></Column>
+                    <Column><Text text="Leave Type"/></Column>
+                    <Column><Text text="From"/></Column>
+                    <Column><Text text="To"/></Column>
+                    <Column><Text text="Days"/></Column>
+                    <Column><Text text="Reason"/></Column>
+                    <Column><Text text="Status"/></Column>
+                    <Column><Text text="Actions"/></Column>
+                </columns>
+
+                <items>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="{employeeName}"/>
+                            <Text text="{leaveType}"/>
+                            <Text text="{fromDate}"/>
+                            <Text text="{toDate}"/>
+                            <Text text="{days}"/>
+                            <Text text="{reason}"/>
+                            <Text text="{status}"/> 
+                            <HBox>
+                                <Button text="Approve" type="Accept" press="onApprove"/>
+                                <Button text="Reject" type="Reject" press="onReject" class="sapUiSmallMarginBegin"/>
+                            </HBox>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+
+</mvc:View>

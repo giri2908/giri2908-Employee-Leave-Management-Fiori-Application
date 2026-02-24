@@ -1,0 +1,138 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "project4.emp.project4",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.17.6",
+      "toolsId": "c321251d-9618-42f6-be11-edc1aefa3eee"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.143.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "project4.emp.project4.i18n.i18n"
+        }
+      },
+      "": {
+          "type": "sap.ui.model.json.JSONModel",
+          "uri": "model/Data/employees.json"
+      },
+      "leaveBalance": {
+          "type": "sap.ui.model.json.JSONModel",
+          "uri": "model/Data/leaveBalance.json"
+      },
+      "leaveStatus": {
+          "type": "sap.ui.model.json.JSONModel",
+          "uri": "model/Data/leaveStatus.json"
+      },
+      "leaveHistory": {
+          "type": "sap.ui.model.json.JSONModel",
+          "uri": "model/Data/leaveHistory.json"
+      }
+
+
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "project4.emp.project4.view",
+        "async": true,
+        "viewPath": "project4.emp.project4.view"
+      },
+      "routes": [
+        {
+          "name": "Routelogin",
+          "pattern": ":?query:",
+          "target": [
+            "Targetlogin"
+          ]
+        },
+        {
+          "name": "employee",
+          "pattern": "employee/{giri}",
+          "target": [
+            "TargetEmpDashboard"
+          ]
+        },
+        {
+          "name": "Admin",
+          "pattern": "Admin:",
+          "target": [
+            "TargetAdminDashboard"
+          ]
+        }
+      ],
+      "targets": {
+        "Targetlogin": {
+          "id": "login",
+          "name": "login"
+        },
+        "TargetEmpDashboard": {
+          "id": "employee",
+          "name": "employee"
+        },
+        "TargetAdminDashboard": {
+          "id": "admin",
+          "name": "admin"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "project4.emp.project4.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

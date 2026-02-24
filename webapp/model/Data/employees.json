@@ -1,0 +1,102 @@
+{
+  "employees": [
+    {
+      "index": "0",
+      "empId": "E001",
+      "name": "Giri",
+      "email": "giri@gmail.com",
+      "role": "Employee",
+      "password": "1234",
+      "department": "IT"
+    },
+    {
+      "index": "1",
+      "empId": "A001",
+      "name": "Abarna",
+      "email": "abarna@gmail.com",
+      "role": "Admin",
+      "password": "admin123",
+      "department": "HR"
+    }
+],
+ "leaveBalance":[
+    {
+      "empId": "E001",
+     
+        "CasualLeave": 10,
+        "SickLeave": 8,
+        "PaidLeave": 15
+      
+    },
+    {
+      "empId": "A001",
+      
+        "CasualLeave": 10,
+        "SickLeave": 8,
+        "PaidLeave": 15
+      
+    }
+],
+
+"leaveRequests":[
+  {
+    "requestId": "REQ001",
+    "empId": "E001",
+    "employeeName": "Giri",
+    "leaveType": "Casual Leave",
+    "fromDate": "2025-11-01",
+    "toDate": "2025-11-25",
+    "days": 4,
+    "reason": "Family function",
+    "status": "Approved",
+    "comments": ""
+  },
+  {
+    "requestId": "REQ002",
+    "empId": "E001",
+    "employeeName": "Giri",
+    "leaveType": "Casual Leave",
+    "fromDate": "2025-12-22",
+    "toDate": "2025-12-25",
+    "days": 4,
+    "reason": "Family function",
+    "status": "Pending",
+    "comments": ""
+  },
+  {
+    "requestId": "REQ003",
+    "empId": "E001",
+    "employeeName": "Giri",
+    "leaveType": "sick Leave",
+    "fromDate": "2025-12-29",
+    "toDate": "2025-12-30",
+    "days": 2,
+    "reason": "",
+    "status": "Pending",
+    "comments": ""
+  }
+],
+
+"leaveTypes":[
+  {
+    "id": "LT01",
+    "type": "Casual Leave",
+    "maxDays": 12
+  },
+  {
+    "id": "LT02",
+    "type": "Sick Leave",
+    "maxDays": 10
+  },
+  {
+    "id": "LT03",
+    "type": "Paid Leave",
+    "maxDays": 15
+  }
+]
+
+
+
+
+
+}

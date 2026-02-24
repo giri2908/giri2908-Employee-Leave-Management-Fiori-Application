@@ -1,0 +1,61 @@
+<mvc:View controllerName="project4.emp.project4.controller.employee"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Page id="page3" title="Employee Dashboard">
+        
+           <VBox class="sapUiSmallMargin">
+
+         <ObjectHeader id="header"
+            title="{name}"
+            number="{empId}"
+            intro="Department: {department}"
+         />
+         <Toolbar>
+            <Button text="Apply Leave" type="Emphasized" press="onApplyLeave"/>
+            <Button text="Leave History" press="onViewHistory"/> 
+        </Toolbar>
+        <VBox id="applyForm" visible="false">
+                    <Label text="Select Leave Type"/>
+                    <Select id="leaveType" width="200px">
+                    <items>
+                        <core:Item text="Casual Leave" key="casual"/>
+                        <core:Item text="Sick Leave" key="sick"/>
+                        <core:Item text="Paid Leave" key="paid"/>
+                    </items>
+                    </Select>
+                    <HBox >
+                    <Label text="From Date"/>
+                    <DatePicker id="fromDate" width="200px" change="onDateChange"/>
+
+                    <Label text="To Date"/>
+                    <DatePicker id="toDate" width="200px" change="onDateChange"/>
+
+                    <Label text="Total Days"></Label>
+                    <Text id="totalDays" text=" 0 days"></Text>
+                    </HBox>
+                    <Label text="Reason"></Label>
+                    <TextArea id="Reason"></TextArea>
+                    <Button text="Submit" type="Accept" press="ApplyLeave"/>
+
+        </VBox>
+
+         <Panel headerText="Leave Balance">
+            <List>
+                <StandardListItem title="Casual Leave" info="{leaveBalance>/casualLeave} Days"/>
+                <StandardListItem title="Sick Leave" info="{leaveBalance>/sickLeave} Days"/>
+                <StandardListItem title="Paid Leave" info="{leaveBalance>/paidLeave} Days"/>
+            </List>
+        </Panel>
+
+         <Panel headerText="Recent Leave Status">
+            <List  growing="true" growingThreshold="3"  items="{leaveStatus>/leaveRequests}">
+                <StandardListItem title="{leaveStatus>fromDate} TO {leaveStatus>toDate}" info="{leaveStatus>status}"/>
+            </List>
+        </Panel>
+
+          
+        
+            </VBox>
+    </Page>
+</mvc:View>

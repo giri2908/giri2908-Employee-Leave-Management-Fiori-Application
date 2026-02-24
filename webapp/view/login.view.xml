@@ -1,0 +1,38 @@
+<mvc:View controllerName="project4.emp.project4.controller.login"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page1" title="Employee Login Portal">
+         <content>
+            <VBox class="sapUiSmallMargin" alignItems="Center" justifyContent="Center" width="100%">
+                
+                
+                <Title text="Login" level="H2" class="sapUiMediumMarginTop"/>
+
+                <Input
+                    id="emailInput"
+                    placeholder="Enter Email"
+                    type="Email"
+                    value="{login>/email}"
+                    width="250px"
+                    class="sapUiSmallMarginTop"/>
+
+                <Input
+                    id="passwordInput"
+                    placeholder="Enter Password"
+                    type="Password"
+                    value="{login>/password}"
+                    width="250px"
+                    class="sapUiSmallMargin"/>
+                
+                <Button
+                    text="Login"
+                    width="250px"
+                    type="Emphasized"
+                    press="onLogin"
+                    class="sapUiSmallMarginTop"/>
+
+            </VBox>
+        </content>
+
+    </Page>
+</mvc:View>

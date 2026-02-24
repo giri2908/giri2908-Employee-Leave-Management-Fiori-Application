@@ -1,2 +1,36 @@
-# giri2908-Employee-Leave-Management-Fiori-Application
-Designed and developed a Fiori-style SAP UI5 web application for managing employee leave requests.Implemented MVC architecture, XML views, and data binding for efficient UI interaction. Enabled employees to apply and track leaves, and managers to approve or reject requests.Integrated mock JSON models with routing and navigation b/w multiple pages.
+## Application Details
+|               |
+| ------------- |
+|**Generation Date and Time**<br>Sun Nov 30 2025 23:01:12 GMT+0530 (India Standard Time)|
+|**App Generator**<br>SAP Fiori Application Generator|
+|**App Generator Version**<br>1.17.6|
+|**Generation Platform**<br>Visual Studio Code|
+|**Template Used**<br>Basic|
+|**Service Type**<br>None|
+|**Service URL**<br>N/A|
+|**Module Name**<br>project4|
+|**Application Title**<br>EmployeeLeaveManagent|
+|**Namespace**<br>project4.emp|
+|**UI5 Theme**<br>sap_horizon|
+|**UI5 Version**<br>1.143.0|
+|**Enable Code Assist Libraries**<br>False|
+|**Enable TypeScript**<br>False|
+|**Add Eslint configuration**<br>False|
+
+## project4
+
+An SAP Fiori application.
+
+### Starting the generated app
+
+-   This app has been generated using the SAP Fiori tools - App Generator, as part of the SAP Fiori tools suite.  In order to launch the generated app, simply run the following from the generated app root folder:
+
+```
+    npm start
+```
+
+#### Pre-requisites:
+
+1. Active NodeJS LTS (Long Term Support) version and associated supported NPM version.  (See https://nodejs.org)
+
+
